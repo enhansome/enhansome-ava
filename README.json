@@ -597,7 +597,7 @@
             "open_issues": 1,
             "owner": "sindresorhus",
             "repo": "execa",
-            "stars": 7684,
+            "stars": 7690,
             "topics": [
               "binary",
               "child-process",
@@ -680,7 +680,7 @@
             "open_issues": 0,
             "owner": "sindresorhus",
             "repo": "pify",
-            "stars": 1501,
+            "stars": 1502,
             "topics": [
               "promise-utilities",
               "promises",
@@ -705,7 +705,7 @@
             "open_issues": 0,
             "owner": "sindresorhus",
             "repo": "delay",
-            "stars": 625,
+            "stars": 626,
             "topics": []
           },
           "first_seen": "2026-08-29T02:00:57.472Z"
@@ -747,7 +747,7 @@
             "open_issues": 0,
             "owner": "sindresorhus",
             "repo": "get-stream",
-            "stars": 363,
+            "stars": 364,
             "topics": []
           },
           "first_seen": "2026-08-29T02:00:57.472Z"
@@ -805,7 +805,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T01:48:12.486Z",
+    "last_updated": "2026-11-29T00:14:47.050Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome AVA resources",
