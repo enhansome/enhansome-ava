@@ -597,7 +597,7 @@
             "open_issues": 1,
             "owner": "sindresorhus",
             "repo": "execa",
-            "stars": 7692,
+            "stars": 7697,
             "topics": [
               "binary",
               "child-process",
@@ -805,7 +805,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T01:10:28.292Z",
+    "last_updated": "2026-12-01T08:52:18.697Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome AVA resources",
