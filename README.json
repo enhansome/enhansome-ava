@@ -597,7 +597,7 @@
             "open_issues": 1,
             "owner": "sindresorhus",
             "repo": "execa",
-            "stars": 7697,
+            "stars": 7709,
             "topics": [
               "binary",
               "child-process",
@@ -654,7 +654,7 @@
             "open_issues": 11,
             "owner": "andywer",
             "repo": "leakage",
-            "stars": 1589,
+            "stars": 1590,
             "topics": [
               "javascript",
               "memory-leak",
@@ -805,7 +805,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T08:52:18.697Z",
+    "last_updated": "2026-12-02T15:30:21.967Z",
     "original_repository_info": {
       "archived": false,
       "description": "Awesome AVA resources",
